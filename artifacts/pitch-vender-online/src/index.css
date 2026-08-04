@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-primary: var(--slide-primary);
+  --color-accent: var(--slide-accent);
+  --color-bg: var(--slide-bg);
+  --color-text: var(--slide-text);
+  --color-muted: var(--slide-muted);
+  --color-success: var(--slide-success);
+  --color-danger: var(--slide-danger);
+  --font-display: var(--font-display-family);
+  --font-body: var(--font-body-family);
+}
+
+:root {
+  /* Paleta premium agência digital — fundo escuro, roxo e ciano */
+  --slide-primary: #7C3AED;      /* violeta */
+  --slide-accent: #06B6D4;       /* ciano */
+  --slide-bg: #08090F;           /* quase-preto azulado */
+  --slide-text: #F1F5F9;         /* branco levemente azulado */
+  --slide-muted: #94A3B8;        /* cinza-ardósia */
+  --slide-success: #22C55E;      /* verde para checkmarks */
+  --slide-danger: #F97316;       /* laranja para x marks */
+  --font-display-family: 'Sora', system-ui, sans-serif;
+  --font-body-family: 'DM Sans', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--slide-bg);
+  color: var(--slide-text);
+}
+
+.slide {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slide-viewer {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}

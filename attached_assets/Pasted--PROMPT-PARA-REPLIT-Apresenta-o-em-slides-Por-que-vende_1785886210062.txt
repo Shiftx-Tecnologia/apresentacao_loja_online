@@ -1,0 +1,65 @@
+# PROMPT PARA REPLIT — Apresentação em slides "Por que vender online"
+
+Copie e cole o texto abaixo inteiro no chat do Agent do Replit.
+
+---
+
+Crie uma **apresentação de slides em formato de site** (tipo Pitch, Beautiful.ai ou Prezi), não uma landing page de scroll contínuo. Ou seja: cada seção é um SLIDE em tela cheia (100vh), e a navegação entre eles é por clique em setas, pelas teclas do teclado (seta direita/esquerda ou espaço) e por indicadores de página (bolinhas ou barra de progresso no rodapé). É pra eu usar em reunião comercial com um cliente leigo em marketing digital, indo slide por slide como numa apresentação de PowerPoint, só que muito mais bonita e com efeitos visuais.
+
+## Stack e comportamento técnico
+- HTML + CSS + JavaScript puro (pode usar React se for mais simples de manter o estado do slide atual).
+- Cada slide ocupa 100% da tela (altura e largura), sem scroll dentro do slide — o conteúdo precisa caber.
+- Transição entre slides: fade + slide horizontal suave (tipo carrossel), com boa easing (não linear).
+- Navegação:
+  - Setas de "anterior/próximo" fixas nas laterais ou embaixo.
+  - Teclado: seta direita/espaço avança, seta esquerda volta.
+  - Indicador de progresso (bolinhas clicáveis ou barra fina no topo/rodapé) mostrando em qual slide estou e permitindo pular direto pra um slide específico.
+  - Suporte a swipe (arrastar) no mobile/touch.
+- Cada slide deve ter uma entrada animada dos elementos internos (título, depois bullet points, depois imagem) em sequência, tipo apresentação profissional — use Intersection Observer ou reinicie a animação sempre que o slide fica ativo.
+- Numeração visível "Slide 3 de 10" no canto.
+- Tema visual: fundo escuro com gradientes sutis (roxo/azul/verde-água), tipografia grande e bold nos títulos (estilo "apresentação de agência", não "documento corporativo"), bastante espaço em branco, um elemento visual/ícone/mockup por slide.
+- Totalmente responsivo — vou poder abrir isso tanto no notebook durante a reunião quanto no celular pra mandar pro cliente depois.
+
+## Estrutura dos slides (nessa ordem — um slide por item)
+
+**Slide 1 — Capa / Abertura**
+Título de impacto: "Seu produto merece ser visto — não só nas prateleiras." Subtítulo curto. Espaço reservado para o nome do cliente: `{{NOME_DO_CLIENTE}}`.
+
+**Slide 2 — O problema: por que estar online importa**
+2-3 estatísticas de impacto em destaque (números grandes, com legenda pequena embaixo). Marque no código com comentário `// PLACEHOLDER — validar dado antes de apresentar` já que são só ilustrativos.
+
+**Slide 3 — As 3 camadas: catálogo, site e e-commerce**
+3 blocos lado a lado (empilhados no mobile) mostrando a evolução natural:
+- Catálogo digital (vitrine simples pra WhatsApp/redes, rápido e barato)
+- Site institucional (presença própria, aparece no Google, profissionalismo)
+- E-commerce completo (venda 24h, carrinho, pagamento automático)
+Deixe visualmente claro que é uma escada — não precisa começar pelo topo.
+
+**Slide 4 — Mockup: catálogo funcionando na prática**
+Um mockup visual de celular simulando uma conversa de WhatsApp com fotos de produto, nome, preço e botão "comprar" sendo enviado. Pode ser feito em CSS/SVG com imagens placeholder (picsum.photos ou similar).
+
+**Slide 5 — Tráfego orgânico x tráfego pago**
+Comparação em duas colunas:
+- Orgânico: SEO, conteúdo, redes sociais, Google Meu Negócio — mais lento, mas constrói base de longo prazo.
+- Pago: anúncios (Meta Ads, Google Ads) — resultado rápido, mas para quando o investimento para.
+Frase de fechamento: "Não é escolher um ou outro. É orgânico pra construir + pago pra acelerar."
+
+**Slide 6 — Google Meu Negócio**
+Explicar que é gratuito, aparece no Google Maps e nas buscas "perto de mim". Reforçar a importância de manter atualizado (fotos, postagens, respostas a avaliações). Ilustração de um card estilo resultado do Google Maps (nome, estrelas, fotos, postagens recentes).
+
+**Slide 7 — O que esperar**
+Lista com ícones de check (verde): crescimento gradual, mais visibilidade e credibilidade, mais gente perguntando preço, dados reais sobre o que vende mais, resultado que se acumula com o tempo.
+
+**Slide 8 — O que NÃO esperar**
+Lista com ícones de x (vermelho/laranja): resultado da noite pro dia, vendas explosivas sem consistência, zero esforço de manutenção, tráfego pago funcionando sem acompanhamento. Frase de fechamento: presença digital é investimento contínuo, não projeto que "termina".
+
+**Slide 9 — Mockups finais lado a lado**
+Catálogo no WhatsApp + página de produto num site (grid de produtos, preço, botão comprar), lado a lado pra reforçar visualmente a evolução mostrada no slide 3.
+
+**Slide 10 — Chamada final**
+Título forte: "Vamos colocar sua marca no lugar onde seu cliente já está procurando." Botão grande "Quero começar" e botão secundário "Falar no WhatsApp". Espaço para logo/nome do cliente `{{NOME_DO_CLIENTE}}`.
+
+## Observações finais
+- Todo o conteúdo textual deve estar centralizado em um objeto JS de configuração no topo do arquivo (tipo `const slides = [...]`), fácil de editar, porque vou reaproveitar essa mesma apresentação pra clientes diferentes trocando só texto e imagens.
+- Comente o código em português.
+- Não apresente estatísticas inventadas como fato definitivo — marque como placeholder pra eu revisar e trocar por dado real antes de qualquer reunião.

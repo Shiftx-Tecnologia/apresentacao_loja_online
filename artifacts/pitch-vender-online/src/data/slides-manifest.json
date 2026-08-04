@@ -1,0 +1,82 @@
+[
+  {
+    "id": "a1b2c3d4-e001-4001-8001-000000000001",
+    "position": 1,
+    "title": "Capa",
+    "description": "Slide de abertura com título de impacto",
+    "filepath": "src/pages/slides/Slide01Capa.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e002-4002-8002-000000000002",
+    "position": 2,
+    "title": "Por que estar online importa",
+    "description": "Estatísticas de impacto e o problema da invisibilidade digital",
+    "filepath": "src/pages/slides/Slide02Problema.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e003-4003-8003-000000000003",
+    "position": 3,
+    "title": "As 3 camadas da presença digital",
+    "description": "Catálogo digital, site institucional e e-commerce completo",
+    "filepath": "src/pages/slides/Slide03Camadas.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e004-4004-8004-000000000004",
+    "position": 4,
+    "title": "Catálogo digital na prática",
+    "description": "Mockup de catálogo de produto compartilhado pelo WhatsApp",
+    "filepath": "src/pages/slides/Slide04MockupWA.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e005-4005-8005-000000000005",
+    "position": 5,
+    "title": "Tráfego orgânico vs tráfego pago",
+    "description": "Comparação dos dois canais e como combiná-los",
+    "filepath": "src/pages/slides/Slide05Trafego.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e006-4006-8006-000000000006",
+    "position": 6,
+    "title": "Google Meu Negócio",
+    "description": "Presença gratuita no Google Maps e buscas locais",
+    "filepath": "src/pages/slides/Slide06Google.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e007-4007-8007-000000000007",
+    "position": 7,
+    "title": "O que esperar",
+    "description": "Resultados reais da presença digital bem feita",
+    "filepath": "src/pages/slides/Slide07Esperar.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e008-4008-8008-000000000008",
+    "position": 8,
+    "title": "O que não esperar",
+    "description": "Expectativas realistas para não se frustrar no processo",
+    "filepath": "src/pages/slides/Slide08NaoEsperar.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e009-4009-8009-000000000009",
+    "position": 9,
+    "title": "Veja na prática",
+    "description": "Mockups lado a lado: WhatsApp e página de produto",
+    "filepath": "src/pages/slides/Slide09MockupsFinal.tsx",
+    "speakerNotes": ""
+  },
+  {
+    "id": "a1b2c3d4-e010-4010-8010-000000000010",
+    "position": 10,
+    "title": "Chamada final",
+    "description": "CTA forte e próximos passos para o cliente",
+    "filepath": "src/pages/slides/Slide10Cta.tsx",
+    "speakerNotes": ""
+  }
+]

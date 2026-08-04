@@ -1,0 +1,28 @@
+kind = "slides"
+previewPath = "/pitch-vender-online/"
+title = "Por que vender online — Slides"
+description = "Apresentação de slides em tela cheia (10 slides, 100vh cada) para reuniões comerciais. Convence clientes a investirem em presença digital: catálogo online, site, e-commerce, tráfego pago/orgânico e Google Meu Negócio. Design premium com fundo escuro, gradientes roxo/ciano, tipografia bold e navegação por teclado, swipe e bolinhas de progresso."
+version = "1.0.0"
+id = "artifacts/pitch-vender-online"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/pitch-vender-online/" ]
+localPort = 23911
+
+[services.development]
+run = "pnpm --filter @workspace/pitch-vender-online run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pitch-vender-online", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/pitch-vender-online/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23911"
+BASE_PATH = "/pitch-vender-online/"
