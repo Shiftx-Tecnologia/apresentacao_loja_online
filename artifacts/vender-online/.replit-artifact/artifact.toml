@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Por que vender online"
+description = "Landing page de apresentação comercial estilo pitch deck interativo em português para convencer clientes a investirem em presença digital (catálogo online, site, e-commerce, tráfego pago/orgânico, Google Meu Negócio). Design premium com fundo escuro, animações de scroll-reveal, contadores numéricos e mockups CSS/SVG simulando WhatsApp e páginas de produto."
+version = "1.0.0"
+id = "artifacts/vender-online"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25866
+
+[services.development]
+run = "pnpm --filter @workspace/vender-online run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/vender-online", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/vender-online/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25866"
+BASE_PATH = "/"

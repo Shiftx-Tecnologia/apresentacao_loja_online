@@ -1,0 +1,65 @@
+# PROMPT PARA REPLIT — Apresentação "Por que vender online"
+
+Copie e cole o texto abaixo inteiro no chat do Agent do Replit.
+
+---
+
+Crie uma landing page de apresentação (uma única página, scroll vertical, estilo "pitch deck" interativo) para eu usar em reuniões comerciais, convencendo clientes a investirem em presença digital (catálogo online, site, e-commerce, tráfego pago e orgânico, Google Meu Negócio).
+
+## Stack e estilo técnico
+- HTML + CSS + JavaScript puro (ou React se for mais fácil pra você manter), tudo em um único projeto, sem backend.
+- Design moderno, "premium", parecido com landing pages de agências de marketing digital de 2026: fundo escuro com gradientes sutis (roxo/azul/verde-água), tipografia grande e bold nos títulos, bastante espaço em branco.
+- Use scroll-reveal (elementos aparecem com fade-in + slide-up conforme o usuário rola a página) usando Intersection Observer ou uma lib como AOS (Animate On Scroll) via CDN.
+- Adicione microanimações: contadores numéricos que sobem (ex: "73% dos consumidores pesquisam online antes de comprar"), hover effects nos cards, glow/parallax leve no herói.
+- Totalmente responsivo (mobile-first, já que provavelmente vou mostrar isso também pelo celular no WhatsApp).
+- Adicione um botão fixo flutuante "Falar no WhatsApp" no canto inferior direito.
+
+## Estrutura de seções (nessa ordem)
+
+### 1. Hero / Abertura de impacto
+- Título grande: algo como "Seu produto merece ser visto — não só nas prateleiras."
+- Subtítulo curto explicando que hoje o cliente pesquisa antes de comprar, em qualquer lugar.
+- Um mockup visual de celular mostrando um catálogo de produtos sendo enviado no WhatsApp (pode ser um mockup ilustrativo em CSS/SVG simulando a tela do WhatsApp com fotos de produto, nome, preço e botão "comprar").
+- CTA: "Ver como isso funciona" (scroll suave pra próxima seção).
+
+### 2. Por que estar online importa (o problema)
+- 3 a 4 cards com estatísticas de impacto (pode usar números plausíveis do mercado de e-commerce/varejo, deixe um comentário no código indicando "// ATUALIZAR COM DADO REAL" pra eu trocar depois por uma fonte confiável).
+- Argumento central: quem não está online, não existe pra uma fatia enorme de compradores. O concorrente que está online fica na frente na hora da decisão.
+
+### 3. Catálogo online / Site / E-commerce — as 3 camadas
+Crie 3 cards lado a lado (empilhados no mobile) explicando a diferença e a evolução natural:
+- **Catálogo digital**: vitrine simples (PDF, link, ou página) pra mandar no WhatsApp e redes sociais — baixo custo, rápido de montar, ótimo primeiro passo.
+- **Site institucional**: presença própria, profissionalismo, aparece no Google, reforça marca.
+- **E-commerce completo**: venda 24h, carrinho, pagamento automático, escala sem depender de atendimento manual.
+- Deixe visualmente claro que é uma escada de evolução, não que precisa começar pelo topo.
+
+### 4. Tráfego Orgânico vs Tráfego Pago
+- Seção comparativa (tabela ou dois cards lado a lado).
+- **Orgânico**: SEO, conteúdo, redes sociais, Google Meu Negócio — resultado mais lento, mas constrói base de longo prazo e não some quando a verba acaba.
+- **Pago**: anúncios (Meta Ads, Google Ads) — resultado rápido, ótimo pra lançar produto ou acelerar vendas, mas para de gerar resultado quando o investimento para.
+- Reforce a mensagem: "Não é escolher um ou outro. É orgânico pra construir + pago pra acelerar."
+
+### 5. Google Meu Negócio (Google Business Profile)
+- Explique que é gratuito e é onde o cliente aparece no Google Maps e nas buscas locais ("perto de mim").
+- Reforce a importância de manter atualizado: fotos recentes, postagens periódicas, respostas a avaliações — isso influencia diretamente o algoritmo e a confiança de quem pesquisa.
+- Ilustração de um card estilo "resultado do Google Maps" com nome da loja, avaliações em estrelas, fotos e postagens.
+
+### 6. O que esperar x O que não esperar (expectativa realista)
+Seção em duas colunas lado a lado, com ícones de check (verde) e x (vermelho/laranja):
+- **O que esperar**: crescimento gradual, aumento de visibilidade e credibilidade, mais gente perguntando preço, dados reais sobre o que vende mais, resultado que se acumula com o tempo.
+- **O que não esperar**: resultado da noite pro dia, vendas explosivas sem consistência, zero esforço de manutenção, tráfego pago funcionando sem acompanhamento.
+- Frase de fechamento da seção: presença digital é investimento contínuo, não um projeto que "termina".
+
+### 7. Prova social / Mockups finais
+- Repita o mockup de catálogo no WhatsApp, agora ao lado de um mockup de página de produto em um site (grid de produtos, preço, botão "comprar").
+- Pode ser tudo simulado com CSS/SVG e placeholders de imagem (use https://picsum.photos ou placeholders com nome do produto).
+
+### 8. Chamada final (CTA)
+- Título forte: "Vamos colocar sua marca no lugar onde seu cliente já está procurando."
+- Botão grande "Quero começar" e botão secundário "Falar no WhatsApp".
+- Espaço para logo/nome da empresa do cliente (deixe um placeholder editável tipo `{{NOME_DO_CLIENTE}}`).
+
+## Observações finais
+- Deixe todos os textos fáceis de editar (idealmente em um objeto JS de configuração no topo do arquivo, tipo `const content = {...}`), porque vou reutilizar esse mesmo layout pra clientes diferentes trocando só o texto e as imagens.
+- Comente o código em português.
+- Não invente estatísticas apresentadas como fato definitivo — marque como placeholder pra eu revisar antes de apresentar pro cliente.
