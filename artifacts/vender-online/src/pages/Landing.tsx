@@ -62,6 +62,33 @@ const content = {
     conclusion: "Não é escolher um ou outro. A estratégia vencedora é: orgânico para construir fundações + pago para acelerar resultados."
   },
   
+  instagram: {
+    badge: "Passo a Passo",
+    title: "Instagram: a vitrine visual do seu negócio",
+    description: "Com mais de 2 bilhões de usuários ativos, o Instagram é onde o seu cliente descobre produtos novos — mesmo sem estar procurando. Uma conta bem configurada vende enquanto você dorme.",
+    steps: [
+      { num: "01", title: "Perfil Comercial", desc: "Troque para conta comercial (gratuito). Adicione nome do negócio, categoria, contato e o link do seu catálogo ou site na bio." },
+      { num: "02", title: "Feed com Identidade", desc: "Fotos e vídeos dos produtos com boa iluminação e fundo limpo. Não precisa ser perfeito — precisa ser consistente. Poste de 3 a 5x por semana." },
+      { num: "03", title: "Stories todo dia", desc: "Stories criam urgência e intimidade. Use para mostrar bastidores, promoções rápidas e perguntas ('Qual cor você prefere?'). Cria relacionamento." },
+      { num: "04", title: "Reels para alcance", desc: "Reels são o maior motor de descoberta do Instagram. Um vídeo curto mostrando o produto em uso pode chegar a milhares de pessoas sem gastar um centavo." },
+    ],
+    tip: "Dica de ouro: responda TODOS os comentários e DMs nos primeiros 30 minutos. O algoritmo recompensa contas que geram conversa."
+  },
+
+  tiktok: {
+    badge: "Canal em Expansão",
+    title: "TikTok: onde produtos viralizam do nada",
+    description: "O TikTok tem o algoritmo mais democrático das redes sociais. Uma conta nova com zero seguidores pode ter um vídeo assistido por 100.000 pessoas na primeira semana — sem pagar nada.",
+    reasons: [
+      { icon: "🎯", title: "Alcance orgânico real", desc: "O 'Para Você' do TikTok entrega seus vídeos para pessoas que nunca ouviram falar de você, baseado no comportamento delas, não nos seus seguidores." },
+      { icon: "🛍️", title: "TikTok Shop", desc: "Você consegue linkar produtos diretamente no vídeo. O usuário vê, clica, compra sem sair do app. E-commerce embutido na rede social." },
+      { icon: "⚡", title: "Impulso de compra", desc: "Vídeos curtos criam desejo instantâneo. 'Precisei disso sem saber que precisava.' É o formato perfeito para produtos visuais e novidades." },
+      { icon: "📈", title: "Concorrência ainda baixa", desc: "Muitos negócios locais ainda não estão no TikTok. Quem chega antes constrói autoridade antes da concorrência acordar." },
+    ],
+    ideas: ["Mostre o produto sendo feito ou embalado", "Antes e depois (uma necessidade sendo resolvida)", "Unboxing do seu próprio produto", "Responda uma dúvida frequente dos clientes", "Bastidores do dia a dia do negócio"],
+    tip: "Não precisa dançar. Não precisa de filtro. Precisa de boa iluminação, som claro e um produto que resolva um problema real."
+  },
+
   gmb: {
     title: "Google Meu Negócio: A Vitrine Local (e gratuita)",
     description: "É aqui que você aparece no Google Maps e nas pesquisas de 'perto de mim'. Manter atualizado com fotos, horários e responder avaliações constrói autoridade instantânea e influência direta no algoritmo do Google."
@@ -539,7 +566,110 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* SEÇÃO 5: GOOGLE MEU NEGÓCIO */}
+      {/* SEÇÃO 5: INSTAGRAM */}
+      <section id="instagram" className="py-24 relative">
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-pink-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div className="container px-4 md:px-6 mx-auto relative z-10">
+          <FadeIn>
+            <div className="inline-flex items-center rounded-full border border-pink-500/30 bg-pink-500/10 px-3 py-1 text-sm font-medium text-pink-400 mb-6">
+              {content.instagram.badge}
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl font-bold mb-4 max-w-3xl">
+              {content.instagram.title}
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-16 max-w-2xl">
+              {content.instagram.description}
+            </p>
+          </FadeIn>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+            {content.instagram.steps.map((step, i) => (
+              <FadeIn key={i} delay={i * 0.1}>
+                <div className="glass-card rounded-3xl p-7 h-full border border-white/5 hover:border-pink-500/30 transition-colors group">
+                  <div className="text-5xl font-display font-bold text-white/5 mb-4 group-hover:text-pink-500/20 transition-colors">
+                    {step.num}
+                  </div>
+                  <h3 className="text-lg font-bold mb-3">{step.title}</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+
+          <FadeIn delay={0.4}>
+            <div className="max-w-4xl mx-auto rounded-2xl border border-pink-500/20 bg-pink-500/5 p-6 md:p-8 flex items-start gap-4">
+              <div className="text-2xl shrink-0">💡</div>
+              <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+                <span className="text-foreground font-semibold">Dica de ouro: </span>
+                {content.instagram.tip.replace('Dica de ouro: ', '')}
+              </p>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* SEÇÃO 6: TIKTOK */}
+      <section id="tiktok" className="py-24 bg-black/40 border-y border-white/5 relative overflow-hidden">
+        <div className="absolute -right-1/4 top-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/8 blur-[120px] rounded-full pointer-events-none"></div>
+        <div className="container px-4 md:px-6 mx-auto relative z-10">
+          <FadeIn>
+            <div className="inline-flex items-center rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-sm font-medium text-cyan-400 mb-6">
+              {content.tiktok.badge}
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl font-bold mb-4 max-w-3xl">
+              {content.tiktok.title}
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-16 max-w-2xl">
+              {content.tiktok.description}
+            </p>
+          </FadeIn>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+            {content.tiktok.reasons.map((reason, i) => (
+              <FadeIn key={i} delay={i * 0.1}>
+                <div className="glass-card rounded-3xl p-7 h-full border border-white/5 hover:border-cyan-500/30 transition-colors">
+                  <div className="text-4xl mb-4">{reason.icon}</div>
+                  <h3 className="text-lg font-bold mb-3">{reason.title}</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{reason.desc}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <FadeIn delay={0.2}>
+              <div className="glass-card rounded-3xl p-8 border border-white/5">
+                <h3 className="text-xl font-bold mb-6 flex items-center gap-3">
+                  <span className="w-8 h-8 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-400 text-sm">🎬</span>
+                  Ideias de vídeos para começar hoje
+                </h3>
+                <ul className="space-y-4">
+                  {content.tiktok.ideas.map((idea, i) => (
+                    <li key={i} className="flex items-start gap-3 text-muted-foreground">
+                      <Check className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                      <span className="text-sm leading-relaxed">{idea}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </FadeIn>
+
+            <FadeIn delay={0.3}>
+              <div className="rounded-3xl p-8 border border-cyan-500/20 bg-cyan-500/5 flex flex-col justify-center">
+                <div className="text-5xl mb-6 text-center">🚀</div>
+                <p className="text-xl md:text-2xl font-display font-bold text-center mb-4 leading-tight">
+                  "{content.tiktok.tip}"
+                </p>
+                <p className="text-center text-muted-foreground text-sm">
+                  O algoritmo do TikTok favorece consistência. Poste 1 vídeo por dia por 30 dias e observe o que acontece.
+                </p>
+              </div>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO 7: GOOGLE MEU NEGÓCIO */}
       <section id="gmb" className="py-24 relative">
         <div className="container px-4 md:px-6 mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">

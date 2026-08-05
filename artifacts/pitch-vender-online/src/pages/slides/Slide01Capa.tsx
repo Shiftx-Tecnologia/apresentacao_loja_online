@@ -2,11 +2,13 @@
 // Edite o título, subtítulo e o nome do cliente no objeto abaixo
 const content = {
   tag: 'Presença Digital Estratégica',
-  headline: 'Seu produto merece ser visto —',
-  headlineLine2: 'não só nas prateleiras.',
-  subtitle: 'O seu cliente pesquisa online antes de comprar, em qualquer lugar, a qualquer momento.',
-  preparedFor: 'Preparado para',
-  clientName: '{{NOME_DO_CLIENTE}}',
+  headline: 'Saia da venda por indicação.',
+  headlineLine2: 'Tenha seu produto exposto online, 24h.',
+  subtitle:
+    'Estudos mostram que a maioria dos consumidores pesquisa online antes de decidir uma compra — mesmo quando compram na loja física. Se o seu negócio não está no digital, você está invisível pra quem já decidiu comprar. Catálogo digital não é luxo, é estratégia de venda.',
+  statValue: '+150%',
+  statLabel: 'no faturamento do e-commerce brasileiro desde 2019',
+  source: 'Fonte: ABComm — Evolução do e-commerce no Brasil (2019–2025), ecommercebrasil.com.br',
   slideCount: '1 de 10',
 };
 
@@ -89,26 +91,44 @@ export default function Slide01Capa() {
           }}
         />
 
+        {/* Estatística de impacto */}
+        <div className="flex items-baseline gap-[1.2vw] mb-[3vh]">
+          <span
+            className="font-display font-black leading-none"
+            style={{
+              fontSize: '4.2vw',
+              background: 'linear-gradient(90deg, #A78BFA, #22D3EE)',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              backgroundClip: 'text',
+            }}
+          >
+            {content.statValue}
+          </span>
+          <span
+            className="font-body text-muted leading-snug"
+            style={{ fontSize: '1.15vw', maxWidth: '18vw' }}
+          >
+            {content.statLabel}
+          </span>
+        </div>
+
         {/* Subtítulo */}
         <p
           className="font-body text-muted leading-relaxed mb-[5vh]"
-          style={{ fontSize: '1.65vw', maxWidth: '42vw' }}
+          style={{ fontSize: '1.3vw', maxWidth: '48vw' }}
         >
           {content.subtitle}
         </p>
 
-        {/* Nome do cliente */}
-        <div className="flex items-center gap-[1.2vw]">
-          <span className="font-body text-muted" style={{ fontSize: '1.3vw' }}>
-            {content.preparedFor}
-          </span>
-          <span
-            className="font-display font-bold text-text"
-            style={{ fontSize: '1.3vw' }}
-          >
-            {content.clientName}
-          </span>
-        </div>
+      </div>
+
+      {/* Fonte do dado estatístico */}
+      <div
+        className="absolute bottom-[3vh] left-[8vw] font-body"
+        style={{ fontSize: '0.8vw', color: 'rgba(255,255,255,0.4)' }}
+      >
+        {content.source}
       </div>
 
       {/* Numeração */}

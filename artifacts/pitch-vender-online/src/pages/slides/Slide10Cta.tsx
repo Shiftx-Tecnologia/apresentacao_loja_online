@@ -2,9 +2,7 @@
 // Edite clientName para o nome do cliente antes de apresentar
 const content = {
   label: 'Próximos Passos',
-  headline: 'Vamos colocar sua marca no lugar onde seu cliente já está procurando.',
-  subtitle: 'Solução personalizada para',
-  clientName: '{{NOME_DO_CLIENTE}}',
+  headline: 'Em 2026, vender online não é mais opção. É sobrevivência.',
   ctaPrimary: 'Quero começar',
   ctaWhatsApp: 'Falar no WhatsApp',
   whatsappNumber: 'https://wa.me/5511999999999',
@@ -70,31 +68,6 @@ export default function Slide10Cta() {
         >
           {content.headline}
         </h2>
-
-        {/* Subtítulo com nome do cliente */}
-        <div className="flex items-center gap-[1vw] mb-[6vh]">
-          <div
-            style={{
-              height: '1px',
-              width: '4vw',
-              background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.2))',
-            }}
-          />
-          <p
-            className="font-body text-muted"
-            style={{ fontSize: '1.4vw' }}
-          >
-            {content.subtitle}{' '}
-            <span className="font-display font-bold text-text">{content.clientName}</span>
-          </p>
-          <div
-            style={{
-              height: '1px',
-              width: '4vw',
-              background: 'linear-gradient(90deg, rgba(255,255,255,0.2), transparent)',
-            }}
-          />
-        </div>
 
         {/* CTAs como links âncora */}
         <div className="flex items-center gap-[2vw]">
